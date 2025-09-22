@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.personal{
+  background: white;
+  width: 100px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;  
+  
+}
+
+.logo{
+  width: 100px;
+  height: 100px;
+  background: green;
+  border-radius: 100%;
+  margin: 0 auto 10px;
+}
+
+.placeforname {
+  margin: 0;
+  font-size: 30px;
+}
+
+.nickname {
+  margin: 5px 0 20px;
+  color: gray;
+  font-size: 15px;
+}
+
+
+.socialnetworks{
+      margin-bottom: 20px
+}
+
+.social {
+  background:blue;
+  color:white;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.tools {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  
+}
+
+.tools {
+  background: #eee;
+  padding: 5px 10px;
+  border-radius: 6px;
+  
+}
